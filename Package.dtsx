@@ -11,39 +11,10 @@
   DTS:LocaleID="2057"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="51"
-  DTS:VersionGUID="{32D367AD-CF65-49D0-8A65-B2950766F3D7}">
+  DTS:VersionBuild="52"
+  DTS:VersionGUID="{EEE93803-AC97-42D7-81D7-7A5253AAC43D}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
-  <DTS:PackageParameters>
-    <DTS:PackageParameter
-      DTS:CreationName=""
-      DTS:DataType="8"
-      DTS:DTSID="{5D701C16-2CE8-4C1D-8F3E-FE1B3147A701}"
-      DTS:ObjectName="ExcelConnectionManager_ExcelFilePath">
-      <DTS:Property
-        DTS:DataType="8"
-        DTS:Name="ParameterValue">C:\Users\JosephDavidHughes\Desktop\Data Accelerator\Intro to SSIS\exchange_rates.xlsx</DTS:Property>
-    </DTS:PackageParameter>
-    <DTS:PackageParameter
-      DTS:CreationName=""
-      DTS:DataType="8"
-      DTS:DTSID="{1C9E406C-D4FB-44A7-A7B6-98FD69C9B4D7}"
-      DTS:ObjectName="Financial_data_warehouse_ServerName">
-      <DTS:Property
-        DTS:DataType="8"
-        DTS:Name="ParameterValue">localhost\SQLEXPRESS</DTS:Property>
-    </DTS:PackageParameter>
-    <DTS:PackageParameter
-      DTS:CreationName=""
-      DTS:DataType="8"
-      DTS:DTSID="{AC36CE70-6583-4C6B-B5AE-7FF9E3ECF9A1}"
-      DTS:ObjectName="FlatFileConnectionManager_ConnectionString">
-      <DTS:Property
-        DTS:DataType="8"
-        DTS:Name="ParameterValue">C:\Users\JosephDavidHughes\Desktop\Data Accelerator\Intro to SSIS\suppliers.csv</DTS:Property>
-    </DTS:PackageParameter>
-  </DTS:PackageParameters>
   <DTS:Variables />
   <DTS:Executables>
     <DTS:Executable
